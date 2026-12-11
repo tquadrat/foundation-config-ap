@@ -43,9 +43,9 @@ import org.tquadrat.foundation.test.helper.CodeGeneratorTestBase;
  *  interface.
  *
  *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TestCLICodeGenerator.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: TestCLICodeGenerator.java 1303 2026-11-24 01:38:28Z tquadrat $
  */
-@ClassVersion( sourceVersion = "$Id: TestCLICodeGenerator.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: TestCLICodeGenerator.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @DisplayName( "org.tquadrat.foundation.config.ap.impl.TestCLICodeGenerator" )
 public class TestCLICodeGenerator extends CodeGeneratorTestBase
 {

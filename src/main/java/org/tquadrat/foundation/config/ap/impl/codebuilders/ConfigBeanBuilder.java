@@ -72,12 +72,12 @@ import org.tquadrat.foundation.lang.Objects;
  *  {@link ConfigBeanSpec}.}</p>
  *
  *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: ConfigBeanBuilder.java 1164 2026-03-20 17:38:18Z tquadrat $
+ *  @version $Id: ConfigBeanBuilder.java 1303 2026-11-24 01:38:28Z tquadrat $
  *  @UMLGraph.link
  *  @since 0.1.0
  */
 @SuppressWarnings( "OverlyCoupledClass" )
-@ClassVersion( sourceVersion = "$Id: ConfigBeanBuilder.java 1164 2026-03-20 17:38:18Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: ConfigBeanBuilder.java 1303 2026-11-24 01:38:28Z tquadrat $" )
 @API( status = MAINTAINED, since = "0.1.0" )
 public final class ConfigBeanBuilder extends CodeBuilderBase
 {
