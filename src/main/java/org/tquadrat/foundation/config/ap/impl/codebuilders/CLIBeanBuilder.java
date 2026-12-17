@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2023 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -80,18 +80,18 @@ import org.tquadrat.foundation.lang.Objects;
 import org.tquadrat.foundation.util.stringconverter.EnumStringConverter;
 
 /**
- *  The
+ *  <p>{@summary The
  *  {@linkplain org.tquadrat.foundation.config.ap.impl.CodeBuilder code builder implementation}
  *  for the CLI stuff, as defined in
- *  {@link org.tquadrat.foundation.config.CLIBeanSpec}.
+ *  {@link org.tquadrat.foundation.config.CLIBeanSpec}.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: CLIBeanBuilder.java 1231 2026-05-05 14:28:23Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: CLIBeanBuilder.java 1342 2026-12-16 10:05:20Z tquadrat $
  *  @UMLGraph.link
  *  @since 0.1.0
  */
 @SuppressWarnings( "OverlyCoupledClass" )
-@ClassVersion( sourceVersion = "$Id: CLIBeanBuilder.java 1231 2026-05-05 14:28:23Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: CLIBeanBuilder.java 1342 2026-12-16 10:05:20Z tquadrat $" )
 @API( status = MAINTAINED, since = "0.1.0" )
 public final class CLIBeanBuilder extends CodeBuilderBase
 {
@@ -99,7 +99,7 @@ public final class CLIBeanBuilder extends CodeBuilderBase
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The handler classes.
+     *  <p>{@summary The handler classes.}</p>
      */
     private final Map<TypeName,ClassName> m_HandlerClasses = new HashMap<>();
 
@@ -107,7 +107,7 @@ public final class CLIBeanBuilder extends CodeBuilderBase
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code CLIBeanBuilder}.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  context The code generator context.
      */
@@ -148,8 +148,8 @@ public final class CLIBeanBuilder extends CodeBuilderBase
     }   //  build()
 
     /**
-     *  Composes the code that creates the CLI value handler for the given
-     *  property.
+     *  <p>{@summary Composes the code that creates the CLI value handler for the given
+     *  property.}</p>
      *
      *  @param  property    The property.
      *  @return The name of the method that creates the CLI value handler for
@@ -260,8 +260,8 @@ public final class CLIBeanBuilder extends CodeBuilderBase
     }   //  composeValueHandlerCreation()
 
     /**
-     *  Creates the implementation for the method
-     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#dumpParamFileTemplate(OutputStream)}.
+     *  <p>{@summary Creates the implementation for the method
+     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#dumpParamFileTemplate(OutputStream)}.}</p>
      */
     private final void createDumpParamFileTemplate()
     {
@@ -280,8 +280,8 @@ public final class CLIBeanBuilder extends CodeBuilderBase
     }   //  createDumpParamFileTemplate()
 
     /**
-     *  Creates the implementation for the method
-     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#parseCommandLine(String[])}.
+     *  <p>{@summary Creates the implementation for the method
+     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#parseCommandLine(String[])}.}</p>
      *
      *  @param  registry    The registry of the properties that are exposed for
      *      the CLI.
@@ -332,8 +332,8 @@ public final class CLIBeanBuilder extends CodeBuilderBase
     }   //  createParseCommandLine()
 
     /**
-     *  Creates the implementation for the method
-     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#printUsage(OutputStream, CharSequence)}.
+     *  <p>{@summary Creates the implementation for the method
+     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#printUsage(OutputStream, CharSequence)}.}</p>
      *
      *  @param  registry    The registry of the properties that are exposed for
      *      the CLI.
@@ -358,8 +358,8 @@ public final class CLIBeanBuilder extends CodeBuilderBase
     }   //  createPrintUsage()
 
     /**
-     *  Creates the implementation for the method
-     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#retrieveParseErrorMessage()}.
+     *  <p>{@summary Creates the implementation for the method
+     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#retrieveParseErrorMessage()}.}</p>
      *
      *  @param  errorMsgHolder  The field for the parse errors.
      */
@@ -377,9 +377,9 @@ public final class CLIBeanBuilder extends CodeBuilderBase
     }   //  createRetrieveParseErrorMessage()
 
     /**
-     *  Is called by
+     *  <p>{@summary Is called by
      *  {@link #build()}
-     *  to do the work – only if there is work to do …
+     *  to do the work – only if there is work to do …}</p>
      */
     private final void doBuild()
     {

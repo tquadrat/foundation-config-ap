@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2024 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -93,15 +93,15 @@ import org.tquadrat.foundation.lang.Objects;
 import org.tquadrat.foundation.lang.StringConverter;
 
 /**
- *  The abstract base class for all the code builders.
+ *  <p>{@summary The abstract base class for all the code builders.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: CodeBuilderBase.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @version $Id: CodeBuilderBase.java 1342 2026-12-16 10:05:20Z tquadrat $
  *  @UMLGraph.link
  *  @since 0.1.0
  */
 @SuppressWarnings( {"OverlyCoupledClass", "OverlyComplexClass"} )
-@ClassVersion( sourceVersion = "$Id: CodeBuilderBase.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: CodeBuilderBase.java 1342 2026-12-16 10:05:20Z tquadrat $" )
 @API( status = INTERNAL, since = "0.1.0" )
 abstract sealed class CodeBuilderBase implements CodeBuilder
     permits CLIBeanBuilder, ConfigBeanBuilder, I18nSupportBuilder, INIBeanBuilder, MapImplementor, PreferencesBeanBuilder, SessionBeanBuilder
@@ -110,91 +110,90 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     ====** Inner Classes **====================================================
         \*---------------*/
     /**
-     *  The various type to instantiate a
+     *  <p>{@summary The various options for the instantiation of a
      *  {@link StringConverter}
-     *  class.
+     *  class.}</p>
      *
-     *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: CodeBuilderBase.java 1258 2026-06-04 18:33:06Z tquadrat $
+     *  @author Thomas Thrien - thomas.thrien@tquadrat.org
+     *  @version $Id: CodeBuilderBase.java 1342 2026-12-16 10:05:20Z tquadrat $
      *  @UMLGraph.link
      *  @since 0.1.0
      */
-    @ClassVersion( sourceVersion = "$Id: CodeBuilderBase.java 1258 2026-06-04 18:33:06Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: CodeBuilderBase.java 1342 2026-12-16 10:05:20Z tquadrat $" )
     @API( status = INTERNAL, since = "0.1.0" )
     public static enum StringConverterInstantiation
     {
         /**
-         *  The
+         *  <p>{@summary The
          *  {@link StringConverter}
-         *  can be accessed through the {@code INSTANCE} field.
+         *  can be accessed through the {@code INSTANCE} field.}</p>
          */
         BY_INSTANCE,
 
         /**
-         *  The
+         *  <p>{@summary The
          *  {@link StringConverter}
-         *  has to be instantiated by calling its default constructor.
+         *  has to be instantiated by calling its default constructor.}</p>
          */
         THROUGH_CONSTRUCTOR,
 
         /**
-         *  The property is an
+         *  <p>{@summary The property is an
          *  {@link Enum enum},
          *  and the class for the
          *  {@link StringConverter}
          *  is
          *  {@link org.tquadrat.foundation.util.stringconverter.EnumStringConverter},
          *  so the {@code StringConverter} has to be instantiated by a call to
-         *  {@link org.tquadrat.foundation.util.stringconverter.EnumStringConverter#EnumStringConverter(Class)}.
+         *  {@link org.tquadrat.foundation.util.stringconverter.EnumStringConverter#EnumStringConverter(Class)}.}</p>
          */
         AS_ENUM
     }
     //  enum StringConverterInstantiation
 
-
         /*------------*\
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The class builder.
+     *  <p>{@summary The class builder.}</p>
      */
     private final TypeSpec.Builder m_ClassBuilder;
 
     /**
-     *  The composer.
+     *  <p>{@summary The composer.}</p>
      */
     @SuppressWarnings( "UseOfConcreteClass" )
     private final JavaComposer m_Composer;
 
     /**
-     *  The configuration for the code generation.
+     *  <p>{@summary The configuration for the code generation.}</p>
      */
     @SuppressWarnings( "UseOfConcreteClass" )
     private final CodeGenerationConfiguration m_Configuration;
 
     /**
-     *  The builder for body of the constructor.
+     *  <p>{@summary The builder for body of the constructor.}</p>
      */
     private final CodeBlock.Builder m_ConstructorCode;
 
     /**
-     *  The code generator context.
+     *  <p>{@summary The code generator context.}</p>
      */
     private final CodeGeneratorContext m_Context;
 
     /**
-     *  The synchronised flag.
+     *  <p>{@summary The synchronised flag.}</p>
      */
     private final boolean m_IsSynchronized;
 
     /**
-     *  The standard fields.
+     *  <p>{@summary The standard fields.}</p>
      */
     @SuppressWarnings( "StaticCollection" )
     private static final Map<StandardField,FieldSpec> m_StandardFields = new EnumMap<>( StandardField.class );
 
     /**
-     *  The standard methods.
+     *  <p>{@summary The standard methods.}</p>
      */
     @SuppressWarnings( "StaticCollection" )
     private static final Map<StandardMethod,MethodSpec> m_StandardMethods = new EnumMap<>( StandardMethod.class );
@@ -203,9 +202,9 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The registry for the known implementations of
+     *  <p>{@summary The registry for the known implementations of
      *  {@link StringConverter}
-     *  implementations.
+     *  implementations.}</p>
      */
     @SuppressWarnings( "StaticCollection" )
     private static final Map<TypeName,ClassName> m_ConverterRegistry;
@@ -226,7 +225,7 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code CodeBuilderBase}.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  context The code generator context.
      */
@@ -248,7 +247,7 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Adds an argument to the constructor.
+     *  <p>{@summary Adds an argument to the constructor.}</p>
      *
      *  @param  argument    The parameter to add.
      */
@@ -259,7 +258,7 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  addConstructorArgument()
 
     /**
-     *  Adds code to the constructor body.
+     *  <p>{@summary Adds code to the constructor body.}</p>
      *
      *  @param  code    The code to add.
      */
@@ -269,9 +268,9 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  addConstructorCode()
 
     /**
-     *  Adds a warning to the
+     *  <p>{@summary Adds a warning to the
      *  {@link java.lang.SuppressWarnings &#64;SuppressWarnings}
-     *  annotation for the constructor of the new configuration bean.
+     *  annotation for the constructor of the new configuration bean.}</p>
      *
      *  @param  warning The warning to suppress.
      */
@@ -281,7 +280,7 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  addConstructorSuppressedWarning()
 
     /**
-     *  Adds the given field to the new class.
+     *  <p>{@summary Adds the given field to the new class.}</p>
      *
      *  @param  field   The field to add.
      */
@@ -291,7 +290,7 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  addField()
 
     /**
-     *  Adds the given standard field to the new class.
+     *  <p>{@summary Adds the given standard field to the new class.}</p>
      *
      *  @param  reference   The identifier for the standard field.
      *  @param  field   The field to add.
@@ -303,7 +302,7 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  addField()
 
     /**
-     *  Adds the given method to the new class.
+     *  <p>{@summary Adds the given method to the new class.}</p>
      *
      *  @param  method  The method to add.
      */
@@ -313,7 +312,7 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  addMethod()
 
     /**
-     *  Adds the given method to the new class.
+     *  <p>{@summary Adds the given method to the new class.}</p>
      *
      *  @param  reference   The identifier for the standard method.
      *  @param  method  The method to add.
@@ -331,8 +330,8 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     public abstract void build();
 
     /**
-     *  The default implementation of the method that composes an 'add' method
-     *  for the given property.
+     *  <p>{@summary The default implementation of the method that composes an
+     *  'add' method for the given property.}</p>
      *
      *  @param  codeBuilder The factory for the code generation.
      *  @param  property    The property.
@@ -475,16 +474,16 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  composeAddMethod()
 
     /**
-     *  The default implementation of the method that composes a constructor
-     *  fragment for the initialisation of the given property in cases it is
-     *  annotated with
-     *  {@link org.tquadrat.foundation.config.EnvironmentVariable &#64;EnvironmentVariable}.
+     *  <p>{@summary The default implementation of the method that composes a
+     *  constructor fragment for the initialisation of the given property in
+     *  cases it is annotated with
+     *  {@link org.tquadrat.foundation.config.EnvironmentVariable &#64;EnvironmentVariable}.}</p>
      *
      *  @param  codeBuilder The factory for the code generation.
      *  @param  property    The property.
      *  @return The field specification.
      */
-    @SuppressWarnings( {"UseOfConcreteClass", "TypeMayBeWeakened", "StaticMethodOnlyUsedInOneClass"} )
+    @SuppressWarnings( {"UseOfConcreteClass", "TypeMayBeWeakened", "StaticMethodOnlyUsedInOneClass", "NewMethodNamingConvention"} )
     public static CodeBlock composeConstructorFragment4Environment( final CodeBuilder codeBuilder, final PropertySpecImpl property )
     {
         final var builder = requireNonNullArgument( codeBuilder, "codeBuilder" ).getComposer()
@@ -541,16 +540,16 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  composeConstructorFragment4Environment()
 
     /**
-     *  The default implementation of the method that composes a constructor
-     *  fragment for the initialisation of the given property in cases it is
-     *  annotated with
-     *  {@link org.tquadrat.foundation.config.EnvironmentVariable &#64;EnvironmentVariable}.
+     *  <p>{@summary The default implementation of the method that composes a
+     *  constructor fragment for the initialisation of the given property in
+     *  cases it is annotated with
+     *  {@link org.tquadrat.foundation.config.EnvironmentVariable &#64;EnvironmentVariable}.}</p>
      *
      *  @param  codeBuilder The factory for the code generation.
      *  @param  property    The property.
      *  @return The field specification.
      */
-    @SuppressWarnings( {"UseOfConcreteClass", "StaticMethodOnlyUsedInOneClass", "OverlyComplexMethod"} )
+    @SuppressWarnings( {"UseOfConcreteClass", "StaticMethodOnlyUsedInOneClass", "OverlyComplexMethod", "NewMethodNamingConvention", "LocalVariableNamingConvention"} )
     public static CodeBlock composeConstructorFragment4SystemPreference( final CodeBuilder codeBuilder, final PropertySpecImpl property )
     {
         final var composer = requireNonNullArgument( codeBuilder, "codeBuilder" ).getComposer();
@@ -682,16 +681,16 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  composeConstructorFragment4SystemPreference()
 
     /**
-     *  The default implementation of the method that composes a constructor
-     *  fragment for the initialisation of the given property in cases it is
-     *  annotated with
-     *  {@link org.tquadrat.foundation.config.EnvironmentVariable &#64;EnvironmentVariable}.
+     *  <p>{@summary The default implementation of the method that composes a
+     *  constructor fragment for the initialisation of the given property in
+     *  cases it is annotated with
+     *  {@link org.tquadrat.foundation.config.EnvironmentVariable &#64;EnvironmentVariable}.}</p>
      *
      *  @param  codeBuilder The factory for the code generation.
      *  @param  property    The property.
      *  @return The field specification.
      */
-    @SuppressWarnings( {"UseOfConcreteClass", "TypeMayBeWeakened", "StaticMethodOnlyUsedInOneClass"} )
+    @SuppressWarnings( {"UseOfConcreteClass", "TypeMayBeWeakened", "StaticMethodOnlyUsedInOneClass", "NewMethodNamingConvention"} )
     public static CodeBlock composeConstructorFragment4SystemProp( final CodeBuilder codeBuilder, final PropertySpecImpl property )
     {
         final var builder = requireNonNullArgument( codeBuilder, "codeBuilder" ).getComposer()
@@ -738,8 +737,8 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  composeConstructorFragment4SystemProp()
 
     /**
-     *  The default implementation of the method that composes a field for the
-     *  given property.
+     *  <p>{@summary The default implementation of the method that composes a
+     *  field for the given property.}</p>
      *
      *  @param  codeBuilder The factory for the code generation.
      *  @param  property    The property.
@@ -768,8 +767,8 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  composeField()
 
     /**
-     *  The default implementation of the method that composes a getter for the
-     *  given property.
+     *  <p>{@summary The default implementation of the method that composes a
+     *  getter for the given property.}</p>
      *
      *  @param  codeBuilder The factory for the code generation.
      *  @param  property    The property.
@@ -820,8 +819,8 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  composeGetter()
 
     /**
-     *  The default implementation of the method that composes a setter for the
-     *  given property.
+     *  <p>{@summary The default implementation of the method that composes a
+     *  setter for the given property.}</p>
      *
      *  @param  codeBuilder The factory for the code generation.
      *  @param  property    The property.
@@ -896,14 +895,15 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  composeSetter()
 
     /**
-     *  Determines how to instantiate the given implementation of
-     *  {@link org.tquadrat.foundation.lang.StringConverter}.
+     *  <p>{@summary Determines how to instantiate the given implementation of
+     *  {@link org.tquadrat.foundation.lang.StringConverter}.}</p>
      *
      *  @param  stringConverterClass    The String converter class.
      *  @param  isEnum  {@true} if the property is of an
      *      {@link Enum enum} type, {@false} otherwise.
      *  @return The type of instantiation.
      */
+    @SuppressWarnings( "NewMethodNamingConvention" )
     protected static final StringConverterInstantiation determineStringConverterInstantiation( final TypeName stringConverterClass, final boolean isEnum )
     {
         var retValue = THROUGH_CONSTRUCTOR;
@@ -979,7 +979,7 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  getMethod()
 
     /**
-     *  Returns an iterator over the configured properties.
+     *  <p>{@summary Returns an iterator over the configured properties.}</p>
      *
      *  @return The iterator.
      */
@@ -1005,8 +1005,8 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
     }   //  getStringConverter()
 
     /**
-     *  Returns the flag that controls whether the configuration bean has to be
-     *  generated thread safe.
+     *  <p>{@summary Returns the flag that controls whether the configuration
+     *  bean has to be generated thread safe.}</p>
      *
      *  @return {@true} if lock support is required, {@false}
      *      otherwise.

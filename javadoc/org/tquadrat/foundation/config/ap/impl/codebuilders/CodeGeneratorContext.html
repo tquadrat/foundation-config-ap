@@ -34,7 +34,7 @@ loadScripts(document, 'script');</script>
 <noscript>
 <div>JavaScript is disabled on your browser.</div>
 </noscript>
-<header role="banner"><div style="overflow:auto;"><img src="../../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Tool<br>org.tquadrat.foundation.config.ap 0.25.16 API</p></div>      <p>Build: 2026-12-15T08:04:22.938241401Z[UTC]</p>      </div>
+<header role="banner"><div style="overflow:auto;"><img src="../../../../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Tool<br>org.tquadrat.foundation.config.ap 0.25.16 API</p></div>      <p>Build: 2026-12-17T09:15:28.377454618Z[UTC]</p>      </div>
 <nav role="navigation">
 <!-- ========= START OF TOP NAVBAR ======= -->
 <div class="top-nav" id="navbar-top">
@@ -106,11 +106,11 @@ loadScripts(document, 'script');</script>
 <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html" title="class or interface in org.apiguardian.api" class="external-link">@API</a>(<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#status()" title="class or interface in org.apiguardian.api" class="external-link">status</a>=<a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.Status.html#MAINTAINED" title="class or interface in org.apiguardian.api" class="external-link">MAINTAINED</a>,
      <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#since()" title="class or interface in org.apiguardian.api" class="external-link">since</a>="0.1.0")
 </span><span class="modifiers">public interface </span><span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-48">CodeGeneratorContext</a></span></div>
-<div class="block">The API that provides access to the code generator context, including the
-already generated code.</div>
+<div class="block"><p>The API that provides access to the code generator context,
+including the already generated code.</p></div>
 <dl class="notes">
-<dt>Extauthor:</dt>
-<dd>Thomas Thrien - thomas.thrien@tquadrat.org</dd>
+<dt><span class="simpleTagLabel">Author:</span></dt>
+  <dd>Thomas Thrien (<a href="mailto:thomas.thrien@tquadrat.org">thomas.thrien@tquadrat.org</a>)</dd>
 <dt>Version:</dt>
 <dd>$Id: CodeGeneratorContext.java 1061 2023-09-25 16:32:43Z tquadrat $</dd>
 <dt>Since:</dt>
@@ -189,49 +189,50 @@ instance that is used for the code generation.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/CodeBlock.Builder.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">CodeBlock.Builder</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#getConstructorCodeBuilder()" class="member-name-link">getConstructorCodeBuilder</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
-<div class="block">Provides access to the code builder for the constructor body.</div>
+<div class="block">Provides access to the code builder for the constructor
+body.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1"><code>static <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a><wbr>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/CodeBlock.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">CodeBlock</a>&gt;</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1"><code><a href="#getConstructorFragment4EnvironmentComposer()" class="member-name-link">getConstructorFragment4EnvironmentComposer</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1">
-<div class="block">Provides the default implementation of the method that composes a
-constructor fragment for the initialisation of a given property in case
-it is annotated with
+<div class="block">Provides the default implementation of the method that
+composes a constructor fragment for the initialisation of a given
+property in case it is annotated with
 <a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/EnvironmentVariable.html" title="class or interface in org.tquadrat.foundation.config" class="external-link"><code>&#64;EnvironmentVariable</code></a>.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1"><code>static <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a><wbr>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/CodeBlock.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">CodeBlock</a>&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1"><code><a href="#getConstructorFragment4SystemPreferenceComposer()" class="member-name-link">getConstructorFragment4SystemPreferenceComposer</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1">
-<div class="block">Provides the default implementation of the method that composes a
-constructor fragment for the initialisation of a given property in case
-it is annotated with
+<div class="block">Provides the default implementation of the method that
+composes a constructor fragment for the initialisation of a given
+property in case it is annotated with
 <a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/EnvironmentVariable.html" title="class or interface in org.tquadrat.foundation.config" class="external-link"><code>&#64;EnvironmentVariable</code></a>.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1"><code>static <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a><wbr>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/CodeBlock.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">CodeBlock</a>&gt;</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1"><code><a href="#getConstructorFragment4SystemPropComposer()" class="member-name-link">getConstructorFragment4SystemPropComposer</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1">
-<div class="block">Provides the default implementation of the method that composes a
-constructor fragment for the initialisation of a given property in case
-it is annotated with
+<div class="block">Provides the default implementation of the method that
+composes a constructor fragment for the initialisation of a given
+property in case it is annotated with
 <a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/EnvironmentVariable.html" title="class or interface in org.tquadrat.foundation.config" class="external-link"><code>&#64;EnvironmentVariable</code></a>.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1"><code>static <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a><wbr>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/FieldSpec.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">FieldSpec</a>&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1"><code><a href="#getFieldComposer()" class="member-name-link">getFieldComposer</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1">
-<div class="block">Provides the default implementation of the method that composes a field
-for a given property.</div>
+<div class="block">Provides the default implementation of the method that
+composes a field for a given property.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1"><code>static <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a><wbr>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/MethodSpec.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">MethodSpec</a>&gt;</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1"><code><a href="#getGetterComposer()" class="member-name-link">getGetterComposer</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1">
-<div class="block">Provides the default implementation of the method that composes a
-getter for a given property.</div>
+<div class="block">Provides the default implementation of the method that
+composes a getter for a given property.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1"><code>static <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a><wbr>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/MethodSpec.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">MethodSpec</a>&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1"><code><a href="#getSetterComposer()" class="member-name-link">getSetterComposer</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1">
-<div class="block">Provides the default implementation of the method that composes a
-setter for a given property.</div>
+<div class="block">Provides the default implementation of the method that
+composes a setter for a given property.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code>default <a href="../SpecialPropertySpec.html" title="interface in org.tquadrat.foundation.config.ap.impl">SpecialPropertySpec</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab5"><code><a href="#retrieveSpecialPropertySpecification(org.tquadrat.foundation.config.SpecialPropertyType)" class="member-name-link">retrieveSpecialPropertySpecification</a><wbr>(<a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/SpecialPropertyType.html" title="class or interface in org.tquadrat.foundation.config" class="external-link">SpecialPropertyType</a>&nbsp;type)</code></div>
@@ -257,9 +258,9 @@ setter for a given property.</div>
 <h3>addConstructorSuppressedWarning</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-62">addConstructorSuppressedWarning</a></span><wbr><span class="parameters">(<a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/SuppressableWarnings.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">SuppressableWarnings</a>&nbsp;warning)</span></div>
-<div class="block">Adds a warning to the
+<div class="block"><p>Adds a warning to the
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/SuppressWarnings.html" title="class or interface in java.lang" class="external-link"><code>&#64;SuppressWarnings</code></a>
-annotation for the constructor of the new configuration bean.</div>
+annotation for the constructor of the new configuration bean.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>warning</code> - The warning to suppress.</dd>
@@ -272,9 +273,9 @@ annotation for the constructor of the new configuration bean.</div>
 <h3>getClassBuilder</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="return-type"><a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/TypeSpec.Builder.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">TypeSpec.Builder</a></span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-71">getClassBuilder</a></span>()</div>
-<div class="block">Provides access to the
+<div class="block"><p>Provides access to the
 <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/JavaComposer.html#classBuilder(java.lang.CharSequence)" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">class builder</a>
-for the configuration bean.</div>
+for the configuration bean.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The reference to the class builder.</dd>
@@ -287,9 +288,9 @@ for the configuration bean.</div>
 <h3>getComposer</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="return-type"><a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/JavaComposer.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">JavaComposer</a></span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-80">getComposer</a></span>()</div>
-<div class="block">Provides access to the
+<div class="block"><p>Provides access to the
 <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/JavaComposer.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link"><code>JavaComposer</code></a>
-instance that is used for the code generation.</div>
+instance that is used for the code generation.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The reference for the composer.</dd>
@@ -302,8 +303,8 @@ instance that is used for the code generation.</div>
 <h3>getAddMethodComposer</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/MethodSpec.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">MethodSpec</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-88">getAddMethodComposer</a></span>()</div>
-<div class="block">Provides the default implementation of the method that composes an
-'add' method for a given property.</div>
+<div class="block"><p>Provides the default implementation of the method that composes an
+'add' method for a given property.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The composer method.</dd>
@@ -316,10 +317,10 @@ instance that is used for the code generation.</div>
 <h3>getConstructorFragment4EnvironmentComposer</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/CodeBlock.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">CodeBlock</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-98">getConstructorFragment4EnvironmentComposer</a></span>()</div>
-<div class="block">Provides the default implementation of the method that composes a
-constructor fragment for the initialisation of a given property in case
-it is annotated with
-<a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/EnvironmentVariable.html" title="class or interface in org.tquadrat.foundation.config" class="external-link"><code>&#64;EnvironmentVariable</code></a>.</div>
+<div class="block"><p>Provides the default implementation of the method that
+composes a constructor fragment for the initialisation of a given
+property in case it is annotated with
+<a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/EnvironmentVariable.html" title="class or interface in org.tquadrat.foundation.config" class="external-link"><code>&#64;EnvironmentVariable</code></a>.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The composer method.</dd>
@@ -331,11 +332,11 @@ it is annotated with
 <section class="detail" id="getConstructorFragment4SystemPreferenceComposer()">
 <h3>getConstructorFragment4SystemPreferenceComposer</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/CodeBlock.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">CodeBlock</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-108">getConstructorFragment4SystemPreferenceComposer</a></span>()</div>
-<div class="block">Provides the default implementation of the method that composes a
-constructor fragment for the initialisation of a given property in case
-it is annotated with
-<a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/EnvironmentVariable.html" title="class or interface in org.tquadrat.foundation.config" class="external-link"><code>&#64;EnvironmentVariable</code></a>.</div>
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/CodeBlock.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">CodeBlock</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-109">getConstructorFragment4SystemPreferenceComposer</a></span>()</div>
+<div class="block"><p>Provides the default implementation of the method that
+composes a constructor fragment for the initialisation of a given
+property in case it is annotated with
+<a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/EnvironmentVariable.html" title="class or interface in org.tquadrat.foundation.config" class="external-link"><code>&#64;EnvironmentVariable</code></a>.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The composer method.</dd>
@@ -347,11 +348,11 @@ it is annotated with
 <section class="detail" id="getConstructorFragment4SystemPropComposer()">
 <h3>getConstructorFragment4SystemPropComposer</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/CodeBlock.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">CodeBlock</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-118">getConstructorFragment4SystemPropComposer</a></span>()</div>
-<div class="block">Provides the default implementation of the method that composes a
-constructor fragment for the initialisation of a given property in case
-it is annotated with
-<a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/EnvironmentVariable.html" title="class or interface in org.tquadrat.foundation.config" class="external-link"><code>&#64;EnvironmentVariable</code></a>.</div>
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/CodeBlock.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">CodeBlock</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-120">getConstructorFragment4SystemPropComposer</a></span>()</div>
+<div class="block"><p>Provides the default implementation of the method that
+composes a constructor fragment for the initialisation of a given
+property in case it is annotated with
+<a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/EnvironmentVariable.html" title="class or interface in org.tquadrat.foundation.config" class="external-link"><code>&#64;EnvironmentVariable</code></a>.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The composer method.</dd>
@@ -363,9 +364,9 @@ it is annotated with
 <section class="detail" id="getFieldComposer()">
 <h3>getFieldComposer</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/FieldSpec.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">FieldSpec</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-126">getFieldComposer</a></span>()</div>
-<div class="block">Provides the default implementation of the method that composes a field
-for a given property.</div>
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/FieldSpec.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">FieldSpec</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-129">getFieldComposer</a></span>()</div>
+<div class="block"><p>Provides the default implementation of the method that
+composes a field for a given property.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The composer method.</dd>
@@ -377,9 +378,9 @@ for a given property.</div>
 <section class="detail" id="getGetterComposer()">
 <h3>getGetterComposer</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/MethodSpec.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">MethodSpec</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-134">getGetterComposer</a></span>()</div>
-<div class="block">Provides the default implementation of the method that composes a
-getter for a given property.</div>
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/MethodSpec.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">MethodSpec</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-137">getGetterComposer</a></span>()</div>
+<div class="block"><p>Provides the default implementation of the method that
+composes a getter for a given property.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The composer method.</dd>
@@ -391,9 +392,9 @@ getter for a given property.</div>
 <section class="detail" id="getSetterComposer()">
 <h3>getSetterComposer</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/MethodSpec.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">MethodSpec</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-142">getSetterComposer</a></span>()</div>
-<div class="block">Provides the default implementation of the method that composes a
-setter for a given property.</div>
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/BiFunction.html" title="class or interface in java.util.function" class="external-link">BiFunction</a>&lt;<a href="../CodeBuilder.html" title="interface in org.tquadrat.foundation.config.ap.impl">CodeBuilder</a>, <a href="../PropertySpecImpl.html" title="class in org.tquadrat.foundation.config.ap.impl">PropertySpecImpl</a>, <a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/MethodSpec.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">MethodSpec</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-145">getSetterComposer</a></span>()</div>
+<div class="block"><p>Provides the default implementation of the method that
+composes a setter for a given property.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The composer method.</dd>
@@ -405,8 +406,8 @@ setter for a given property.</div>
 <section class="detail" id="getConfiguration()">
 <h3>getConfiguration</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="../../CodeGenerationConfiguration.html" title="class in org.tquadrat.foundation.config.ap">CodeGenerationConfiguration</a></span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-149">getConfiguration</a></span>()</div>
-<div class="block">Provides access to the configuration.</div>
+<div class="member-signature"><span class="return-type"><a href="../../CodeGenerationConfiguration.html" title="class in org.tquadrat.foundation.config.ap">CodeGenerationConfiguration</a></span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-152">getConfiguration</a></span>()</div>
+<div class="block"><p>Provides access to the configuration.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The configuration.</dd>
@@ -418,8 +419,8 @@ setter for a given property.</div>
 <section class="detail" id="getConstructorBuilder()">
 <h3>getConstructorBuilder</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/MethodSpec.Builder.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">MethodSpec.Builder</a></span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-156">getConstructorBuilder</a></span>()</div>
-<div class="block">Provides access to the builder for the constructor.</div>
+<div class="member-signature"><span class="return-type"><a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/MethodSpec.Builder.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">MethodSpec.Builder</a></span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-159">getConstructorBuilder</a></span>()</div>
+<div class="block"><p>Provides access to the builder for the constructor.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The reference to the constructor builder.</dd>
@@ -431,8 +432,9 @@ setter for a given property.</div>
 <section class="detail" id="getConstructorCodeBuilder()">
 <h3>getConstructorCodeBuilder</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/CodeBlock.Builder.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">CodeBlock.Builder</a></span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-163">getConstructorCodeBuilder</a></span>()</div>
-<div class="block">Provides access to the code builder for the constructor body.</div>
+<div class="member-signature"><span class="return-type"><a href="https://tquadrat.github.io/foundation-javacomposer/javadoc/org.tquadrat.foundation.javacomposer/org/tquadrat/foundation/javacomposer/CodeBlock.Builder.html" title="class or interface in org.tquadrat.foundation.javacomposer" class="external-link">CodeBlock.Builder</a></span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-167">getConstructorCodeBuilder</a></span>()</div>
+<div class="block"><p>Provides access to the code builder for the constructor
+body.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The reference to constructor body code builder.</dd>
@@ -444,8 +446,8 @@ setter for a given property.</div>
 <section class="detail" id="retrieveSpecialPropertySpecification(org.tquadrat.foundation.config.SpecialPropertyType)">
 <h3>retrieveSpecialPropertySpecification</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="../SpecialPropertySpec.html" title="interface in org.tquadrat.foundation.config.ap.impl">SpecialPropertySpec</a></span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-171">retrieveSpecialPropertySpecification</a></span><wbr><span class="parameters">(<a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/SpecialPropertyType.html" title="class or interface in org.tquadrat.foundation.config" class="external-link">SpecialPropertyType</a>&nbsp;type)</span></div>
-<div class="block">Returns the definition for the special property type.</div>
+<div class="member-signature"><span class="modifiers">default</span>&nbsp;<span class="return-type"><a href="../SpecialPropertySpec.html" title="interface in org.tquadrat.foundation.config.ap.impl">SpecialPropertySpec</a></span>&nbsp;<span class="element-name"><a href="../../../../../../../src-html/org/tquadrat/foundation/config/ap/impl/codebuilders/CodeGeneratorContext.html#line-175">retrieveSpecialPropertySpecification</a></span><wbr><span class="parameters">(<a href="https://tquadrat.github.io/foundation-config/javadoc/org.tquadrat.foundation.config/org/tquadrat/foundation/config/SpecialPropertyType.html" title="class or interface in org.tquadrat.foundation.config" class="external-link">SpecialPropertyType</a>&nbsp;type)</span></div>
+<div class="block"><p>Returns the definition for the special property type.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>type</code> - The special property type.</dd>

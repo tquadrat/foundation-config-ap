@@ -13,7 +13,7 @@
 <div class="source-container">
 <pre><span class="source-line-no">001</span><span id="line-1">/*</span>
 <span class="source-line-no">002</span><span id="line-2"> * ============================================================================</span>
-<span class="source-line-no">003</span><span id="line-3"> *  Copyright © 2002-2023 by Thomas Thrien.</span>
+<span class="source-line-no">003</span><span id="line-3"> *  Copyright © 2002-2026 by Thomas Thrien.</span>
 <span class="source-line-no">004</span><span id="line-4"> *  All Rights Reserved.</span>
 <span class="source-line-no">005</span><span id="line-5"> * ============================================================================</span>
 <span class="source-line-no">006</span><span id="line-6"> *  Licensed to the public under the agreements of the GNU Lesser General Public</span>
@@ -93,18 +93,18 @@
 <span class="source-line-no">080</span><span id="line-80">import org.tquadrat.foundation.util.stringconverter.EnumStringConverter;</span>
 <span class="source-line-no">081</span><span id="line-81"></span>
 <span class="source-line-no">082</span><span id="line-82">/**</span>
-<span class="source-line-no">083</span><span id="line-83"> *  The</span>
+<span class="source-line-no">083</span><span id="line-83"> *  &lt;p&gt;{@summary The</span>
 <span class="source-line-no">084</span><span id="line-84"> *  {@linkplain org.tquadrat.foundation.config.ap.impl.CodeBuilder code builder implementation}</span>
 <span class="source-line-no">085</span><span id="line-85"> *  for the CLI stuff, as defined in</span>
-<span class="source-line-no">086</span><span id="line-86"> *  {@link org.tquadrat.foundation.config.CLIBeanSpec}.</span>
+<span class="source-line-no">086</span><span id="line-86"> *  {@link org.tquadrat.foundation.config.CLIBeanSpec}.}&lt;/p&gt;</span>
 <span class="source-line-no">087</span><span id="line-87"> *</span>
-<span class="source-line-no">088</span><span id="line-88"> *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org</span>
-<span class="source-line-no">089</span><span id="line-89"> *  @version $Id: CLIBeanBuilder.java 1231 2026-05-05 14:28:23Z tquadrat $</span>
+<span class="source-line-no">088</span><span id="line-88"> *  @author Thomas Thrien - thomas.thrien@tquadrat.org</span>
+<span class="source-line-no">089</span><span id="line-89"> *  @version $Id: CLIBeanBuilder.java 1342 2026-12-16 10:05:20Z tquadrat $</span>
 <span class="source-line-no">090</span><span id="line-90"> *  @UMLGraph.link</span>
 <span class="source-line-no">091</span><span id="line-91"> *  @since 0.1.0</span>
 <span class="source-line-no">092</span><span id="line-92"> */</span>
 <span class="source-line-no">093</span><span id="line-93">@SuppressWarnings( "OverlyCoupledClass" )</span>
-<span class="source-line-no">094</span><span id="line-94">@ClassVersion( sourceVersion = "$Id: CLIBeanBuilder.java 1231 2026-05-05 14:28:23Z tquadrat $" )</span>
+<span class="source-line-no">094</span><span id="line-94">@ClassVersion( sourceVersion = "$Id: CLIBeanBuilder.java 1342 2026-12-16 10:05:20Z tquadrat $" )</span>
 <span class="source-line-no">095</span><span id="line-95">@API( status = MAINTAINED, since = "0.1.0" )</span>
 <span class="source-line-no">096</span><span id="line-96">public final class CLIBeanBuilder extends CodeBuilderBase</span>
 <span class="source-line-no">097</span><span id="line-97">{</span>
@@ -112,7 +112,7 @@
 <span class="source-line-no">099</span><span id="line-99">    ====** Attributes **=======================================================</span>
 <span class="source-line-no">100</span><span id="line-100">        \*------------*/</span>
 <span class="source-line-no">101</span><span id="line-101">    /**</span>
-<span class="source-line-no">102</span><span id="line-102">     *  The handler classes.</span>
+<span class="source-line-no">102</span><span id="line-102">     *  &lt;p&gt;{@summary The handler classes.}&lt;/p&gt;</span>
 <span class="source-line-no">103</span><span id="line-103">     */</span>
 <span class="source-line-no">104</span><span id="line-104">    private final Map&lt;TypeName,ClassName&gt; m_HandlerClasses = new HashMap&lt;&gt;();</span>
 <span class="source-line-no">105</span><span id="line-105"></span>
@@ -120,7 +120,7 @@
 <span class="source-line-no">107</span><span id="line-107">    ====** Constructors **=====================================================</span>
 <span class="source-line-no">108</span><span id="line-108">        \*--------------*/</span>
 <span class="source-line-no">109</span><span id="line-109">    /**</span>
-<span class="source-line-no">110</span><span id="line-110">     *  Creates a new instance of {@code CLIBeanBuilder}.</span>
+<span class="source-line-no">110</span><span id="line-110">     *  &lt;p&gt;{@summary {@constructor}}&lt;/p&gt;</span>
 <span class="source-line-no">111</span><span id="line-111">     *</span>
 <span class="source-line-no">112</span><span id="line-112">     *  @param  context The code generator context.</span>
 <span class="source-line-no">113</span><span id="line-113">     */</span>
@@ -161,8 +161,8 @@
 <span class="source-line-no">148</span><span id="line-148">    }   //  build()</span>
 <span class="source-line-no">149</span><span id="line-149"></span>
 <span class="source-line-no">150</span><span id="line-150">    /**</span>
-<span class="source-line-no">151</span><span id="line-151">     *  Composes the code that creates the CLI value handler for the given</span>
-<span class="source-line-no">152</span><span id="line-152">     *  property.</span>
+<span class="source-line-no">151</span><span id="line-151">     *  &lt;p&gt;{@summary Composes the code that creates the CLI value handler for the given</span>
+<span class="source-line-no">152</span><span id="line-152">     *  property.}&lt;/p&gt;</span>
 <span class="source-line-no">153</span><span id="line-153">     *</span>
 <span class="source-line-no">154</span><span id="line-154">     *  @param  property    The property.</span>
 <span class="source-line-no">155</span><span id="line-155">     *  @return The name of the method that creates the CLI value handler for</span>
@@ -273,8 +273,8 @@
 <span class="source-line-no">260</span><span id="line-260">    }   //  composeValueHandlerCreation()</span>
 <span class="source-line-no">261</span><span id="line-261"></span>
 <span class="source-line-no">262</span><span id="line-262">    /**</span>
-<span class="source-line-no">263</span><span id="line-263">     *  Creates the implementation for the method</span>
-<span class="source-line-no">264</span><span id="line-264">     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#dumpParamFileTemplate(OutputStream)}.</span>
+<span class="source-line-no">263</span><span id="line-263">     *  &lt;p&gt;{@summary Creates the implementation for the method</span>
+<span class="source-line-no">264</span><span id="line-264">     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#dumpParamFileTemplate(OutputStream)}.}&lt;/p&gt;</span>
 <span class="source-line-no">265</span><span id="line-265">     */</span>
 <span class="source-line-no">266</span><span id="line-266">    private final void createDumpParamFileTemplate()</span>
 <span class="source-line-no">267</span><span id="line-267">    {</span>
@@ -293,8 +293,8 @@
 <span class="source-line-no">280</span><span id="line-280">    }   //  createDumpParamFileTemplate()</span>
 <span class="source-line-no">281</span><span id="line-281"></span>
 <span class="source-line-no">282</span><span id="line-282">    /**</span>
-<span class="source-line-no">283</span><span id="line-283">     *  Creates the implementation for the method</span>
-<span class="source-line-no">284</span><span id="line-284">     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#parseCommandLine(String[])}.</span>
+<span class="source-line-no">283</span><span id="line-283">     *  &lt;p&gt;{@summary Creates the implementation for the method</span>
+<span class="source-line-no">284</span><span id="line-284">     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#parseCommandLine(String[])}.}&lt;/p&gt;</span>
 <span class="source-line-no">285</span><span id="line-285">     *</span>
 <span class="source-line-no">286</span><span id="line-286">     *  @param  registry    The registry of the properties that are exposed for</span>
 <span class="source-line-no">287</span><span id="line-287">     *      the CLI.</span>
@@ -345,8 +345,8 @@
 <span class="source-line-no">332</span><span id="line-332">    }   //  createParseCommandLine()</span>
 <span class="source-line-no">333</span><span id="line-333"></span>
 <span class="source-line-no">334</span><span id="line-334">    /**</span>
-<span class="source-line-no">335</span><span id="line-335">     *  Creates the implementation for the method</span>
-<span class="source-line-no">336</span><span id="line-336">     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#printUsage(OutputStream, CharSequence)}.</span>
+<span class="source-line-no">335</span><span id="line-335">     *  &lt;p&gt;{@summary Creates the implementation for the method</span>
+<span class="source-line-no">336</span><span id="line-336">     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#printUsage(OutputStream, CharSequence)}.}&lt;/p&gt;</span>
 <span class="source-line-no">337</span><span id="line-337">     *</span>
 <span class="source-line-no">338</span><span id="line-338">     *  @param  registry    The registry of the properties that are exposed for</span>
 <span class="source-line-no">339</span><span id="line-339">     *      the CLI.</span>
@@ -371,8 +371,8 @@
 <span class="source-line-no">358</span><span id="line-358">    }   //  createPrintUsage()</span>
 <span class="source-line-no">359</span><span id="line-359"></span>
 <span class="source-line-no">360</span><span id="line-360">    /**</span>
-<span class="source-line-no">361</span><span id="line-361">     *  Creates the implementation for the method</span>
-<span class="source-line-no">362</span><span id="line-362">     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#retrieveParseErrorMessage()}.</span>
+<span class="source-line-no">361</span><span id="line-361">     *  &lt;p&gt;{@summary Creates the implementation for the method</span>
+<span class="source-line-no">362</span><span id="line-362">     *  {@link org.tquadrat.foundation.config.CLIBeanSpec#retrieveParseErrorMessage()}.}&lt;/p&gt;</span>
 <span class="source-line-no">363</span><span id="line-363">     *</span>
 <span class="source-line-no">364</span><span id="line-364">     *  @param  errorMsgHolder  The field for the parse errors.</span>
 <span class="source-line-no">365</span><span id="line-365">     */</span>
@@ -390,9 +390,9 @@
 <span class="source-line-no">377</span><span id="line-377">    }   //  createRetrieveParseErrorMessage()</span>
 <span class="source-line-no">378</span><span id="line-378"></span>
 <span class="source-line-no">379</span><span id="line-379">    /**</span>
-<span class="source-line-no">380</span><span id="line-380">     *  Is called by</span>
+<span class="source-line-no">380</span><span id="line-380">     *  &lt;p&gt;{@summary Is called by</span>
 <span class="source-line-no">381</span><span id="line-381">     *  {@link #build()}</span>
-<span class="source-line-no">382</span><span id="line-382">     *  to do the work – only if there is work to do …</span>
+<span class="source-line-no">382</span><span id="line-382">     *  to do the work – only if there is work to do …}&lt;/p&gt;</span>
 <span class="source-line-no">383</span><span id="line-383">     */</span>
 <span class="source-line-no">384</span><span id="line-384">    private final void doBuild()</span>
 <span class="source-line-no">385</span><span id="line-385">    {</span>

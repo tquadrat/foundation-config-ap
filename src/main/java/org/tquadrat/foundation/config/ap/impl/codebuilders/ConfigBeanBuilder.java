@@ -71,7 +71,7 @@ import org.tquadrat.foundation.lang.Objects;
  *  for the basic stuff, as defined in
  *  {@link ConfigBeanSpec}.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: ConfigBeanBuilder.java 1303 2026-11-24 01:38:28Z tquadrat $
  *  @UMLGraph.link
  *  @since 0.1.0
@@ -85,7 +85,7 @@ public final class ConfigBeanBuilder extends CodeBuilderBase
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new instance of {@code ConfigBeanBuilder}.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  context The code generator context.
      */
@@ -98,7 +98,7 @@ public final class ConfigBeanBuilder extends CodeBuilderBase
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Adds the listener support to the new class.
+     *  {@summary Adds the listener support to the new class.}
      */
     private final void addListenerSupport()
     {
@@ -153,7 +153,7 @@ public final class ConfigBeanBuilder extends CodeBuilderBase
     }   //  addListenerSupport()
 
     /**
-     *  Adds locking support to the new class.
+     *  <p>{@summary Adds locking support to the new class.}</p>
      */
     private final void addLockSupport()
     {
@@ -189,13 +189,13 @@ public final class ConfigBeanBuilder extends CodeBuilderBase
     }   //  addLockSupport()
 
     /**
-     *  Adds &quot;unchecked&quot; to the
+     *  <p>{@summary Adds &quot;unchecked&quot; to the
      *  {@link SuppressWarnings}
      *  annotation for the constructor if the given type is a
      *  {@link java.util.List},
      *  {@link java.util.Set},
      *  {@link java.util.Map}
-     *  or an otherwise parameterised type.
+     *  or an otherwise parameterised type.}</p>
      *
      *  @param  typeName    The type to check.
      *
@@ -233,11 +233,13 @@ public final class ConfigBeanBuilder extends CodeBuilderBase
     }   //  build()
 
     /**
-     *  Composes the constructor code that initialises the properties from the
-     *  result of a call to the {@code initData()} method.
+     *  <p>{@summary Composes the constructor code that initialises the
+     *  properties from the result of a call to the {@code initData()}
+     *  method.}</p>
      *
      *  @param  method  The {@code initData()} method.
      */
+    @SuppressWarnings( "NewMethodNamingConvention" )
     private final void composeInitializationCodeFromMethod( final MethodSpec method )
     {
         final var builder = getComposer().codeBlockBuilder()
@@ -318,12 +320,12 @@ public final class ConfigBeanBuilder extends CodeBuilderBase
     }   //  composeInitializationCodeFromMethod()
 
     /**
-     *  Composes the constructor code that initialises the properties from the
-     *  provided resource.
+     *  <p>{@summary Composes the constructor code that initialises the
+     *  properties from the provided resource.}</p>
      *
      *  @param  resourceName    The name of the resource.
      */
-    @SuppressWarnings( "OverlyComplexMethod" )
+    @SuppressWarnings( {"OverlyComplexMethod", "NewMethodNamingConvention"} )
     private final void composeInitializationCodeFromResource( final String resourceName )
     {
         //---* The code that loads the properties from the resource *----------
@@ -549,7 +551,8 @@ public final class ConfigBeanBuilder extends CodeBuilderBase
     }   //  createToString()
 
     /**
-     *  Generates the methods, fields and other code for the given property.
+     *  <p>{@summary Generates the methods, fields and other code for the given
+     *  property.}</p>
      *
      *  @param  rawProperty    The property specification.
      */
