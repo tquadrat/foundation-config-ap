@@ -96,12 +96,12 @@ import org.tquadrat.foundation.lang.StringConverter;
  *  <p>{@summary The abstract base class for all the code builders.}</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: CodeBuilderBase.java 1342 2026-12-16 10:05:20Z tquadrat $
+ *  @version $Id: CodeBuilderBase.java 1344 2026-12-17 09:53:25Z tquadrat $
  *  @UMLGraph.link
  *  @since 0.1.0
  */
 @SuppressWarnings( {"OverlyCoupledClass", "OverlyComplexClass"} )
-@ClassVersion( sourceVersion = "$Id: CodeBuilderBase.java 1342 2026-12-16 10:05:20Z tquadrat $" )
+@ClassVersion( sourceVersion = "$Id: CodeBuilderBase.java 1344 2026-12-17 09:53:25Z tquadrat $" )
 @API( status = INTERNAL, since = "0.1.0" )
 abstract sealed class CodeBuilderBase implements CodeBuilder
     permits CLIBeanBuilder, ConfigBeanBuilder, I18nSupportBuilder, INIBeanBuilder, MapImplementor, PreferencesBeanBuilder, SessionBeanBuilder
@@ -115,11 +115,11 @@ abstract sealed class CodeBuilderBase implements CodeBuilder
      *  class.}</p>
      *
      *  @author Thomas Thrien - thomas.thrien@tquadrat.org
-     *  @version $Id: CodeBuilderBase.java 1342 2026-12-16 10:05:20Z tquadrat $
+     *  @version $Id: CodeBuilderBase.java 1344 2026-12-17 09:53:25Z tquadrat $
      *  @UMLGraph.link
      *  @since 0.1.0
      */
-    @ClassVersion( sourceVersion = "$Id: CodeBuilderBase.java 1342 2026-12-16 10:05:20Z tquadrat $" )
+    @ClassVersion( sourceVersion = "$Id: CodeBuilderBase.java 1344 2026-12-17 09:53:25Z tquadrat $" )
     @API( status = INTERNAL, since = "0.1.0" )
     public static enum StringConverterInstantiation
     {
