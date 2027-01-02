@@ -9,4 +9,4 @@ Refer also to [`foundation-config`](https://tquadrat.github.io/foundation-config
 The current version for the annotation processor is 0.25.17.
 
 ---  
-Last updated: 2027-01-02T15:41:48.069742502+01:00[Europe/Berlin]
+Last updated: 2027-01-02T15:57:06.842526581+01:00[Europe/Berlin]
